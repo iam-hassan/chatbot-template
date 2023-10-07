@@ -1,5 +1,5 @@
-<!-- curated-import -->
-> **Curated import:** Originally created by [@shadcn-ui](https://github.com/shadcn-ui) in [shadcn-ui/chatbot-template](https://github.com/shadcn-ui/chatbot-template). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+<!-- imported-from-upstream -->
+**Originally created by [@shadcn-ui](https://github.com/shadcn-ui) in [shadcn-ui/chatbot-template](https://github.com/shadcn-ui/chatbot-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
 
 ---
 

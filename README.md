@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@shadcn-ui](https://github.com/shadcn-ui) in [shadcn-ui/chatbot-template](https://github.com/shadcn-ui/chatbot-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # chatbot-template
 
 A minimal chatbot template built with Next.js, the [AI SDK](https://ai-sdk.dev), [shadcn/ui](https://ui.shadcn.com), [shadcn/react](https://ui.shadcn.com/docs/react/message-scroller), [shadcn/typeset](https://ui.shadcn.com/docs/typeset) and the [Vercel AI Gateway](https://vercel.com/docs/ai-gateway).
